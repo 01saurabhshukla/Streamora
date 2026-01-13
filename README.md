@@ -1,4 +1,4 @@
-# Antigravity Meet - WebRTC SFU with Mediasoup
+# WebRTC SFU with Mediasoup
 
 A real-time multi-party video conferencing application built with Node.js, Mediasoup, and Vanilla JS.
 
