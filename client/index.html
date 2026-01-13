@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedspot Meet</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for premium feel -->
+    <link href="https://fonts.googleapis.com/css2?family=outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1><i class="fas fa-bolt"></i> Feedspot Meet</h1>
+            <div class="connection-status" id="connection-status">
+                <span class="status-dot"></span> Connecting...
+            </div>
+        </header>
+
+        <main class="video-grid" id="video-grid">
+            <!-- Local User -->
+            <div class="video-tile local">
+                <video id="local-video" autoplay playsinline muted></video>
+                <div class="user-label">You</div>
+                <div class="media-indicators">
+                    <i class="fas fa-microphone" id="local-audio-icon"></i>
+                    <i class="fas fa-video" id="local-video-icon"></i>
+                </div>
+            </div>
+            <!-- Remote users will be added here dynamically -->
+        </main>
+
+        <div class="controls-bar">
+            <button id="btn-audio" class="control-btn active"><i class="fas fa-microphone"></i></button>
+            <button id="btn-video" class="control-btn active"><i class="fas fa-video"></i></button>
+            <button id="btn-camera-switch" class="control-btn"><i class="fas fa-sync"></i></button>
+            <button id="btn-leave" class="control-btn danger"><i class="fas fa-phone-slash"></i></button>
+        </div>
+    </div>
+    <script type="module" src="client.js"></script>
+</body>
+
+</html>
