@@ -9,19 +9,6 @@ A real-time multi-party video conferencing application built with Node.js, Media
 - **Responsive UI**: Clean grid layout for video tiles.
 
 ## Architecture
-
-```mermaid
-graph TD
-    ClientA[Client A] <-->|Signaling (WebSocket)| Server[Node.js Server]
-    ClientB[Client B] <-->|Signaling (WebSocket)| Server
-    
-    ClientA -->|WebRTC Send Transport| MediasoupRouter
-    MediasoupRouter -->|WebRTC Recv Transport| ClientB
-    
-    ClientB -->|WebRTC Send Transport| MediasoupRouter
-    MediasoupRouter -->|WebRTC Recv Transport| ClientA
-```
-
 - **Backend**: Node.js + Express + Socket.IO + Mediasoup (C++ Worker).
 - **Frontend**: Vanilla JS (bundled with Vite).
 
